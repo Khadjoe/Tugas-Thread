@@ -1,18 +1,14 @@
-# Tugas Thread
+# Tugas Thread & Database
 
-Tugas Pemrograman Berorientasi Objek (PBO) - Multi-threading dan Database pada Java (`ThreadAndDB`).
+Project Java lanjutan dari aplikasi toko kartu Pokemon, ditambah koneksi database (`db_toko_pokemon.sql`) dan thread. Dibuat buat tugas mata kuliah PBO.
 
-## Struktur Folder
+## Isi Folder (`ThreadAndDB/src/`)
+- `DatabaseConnection.java` — pengaturan koneksi ke database.
+- `Kartu.java` — model data kartu.
+- `KartuDAO.java` — akses data kartu ke database.
+- `PokemonAppGUI.java` — tampilan GUI aplikasi.
+- `App.java` — entry point buat jalanin program.
+- `db_toko_pokemon.sql` — skrip SQL untuk buat database/tabelnya.
 
-- `ThreadAndDB/src/App.java` — Entry point aplikasi.
-- `ThreadAndDB/src/PokemonAppGUI.java` — Antarmuka GUI aplikasi.
-- `ThreadAndDB/src/Kartu.java` — Model data kartu.
-- `ThreadAndDB/src/KartuDAO.java` — Data Access Object (DAO) untuk operasi database kartu.
-- `ThreadAndDB/src/DatabaseConnection.java` — Konfigurasi koneksi database.
-- `ThreadAndDB/src/db_toko_pokemon.sql` — Skrip SQL database `db_toko_pokemon`.
-
-## Cara Menjalankan
-
-1. Import file `ThreadAndDB/src/db_toko_pokemon.sql` ke database Anda.
-2. Sesuaikan konfigurasi koneksi di `ThreadAndDB/src/DatabaseConnection.java` jika diperlukan.
-3. Compile dan jalankan melalui IDE atau terminal dengan menyertakan driver JDBC database yang digunakan.
+## Catatan
+Sebelum jalanin, pastikan database sudah di-import dari `ThreadAndDB/src/db_toko_pokemon.sql` dan konfigurasi koneksi di `DatabaseConnection.java` sesuai dengan lokal masing-masing.
